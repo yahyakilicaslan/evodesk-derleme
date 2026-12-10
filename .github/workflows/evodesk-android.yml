@@ -90,7 +90,7 @@ jobs:
           echo "serverPort=21116" >> $GITHUB_ENV
           echo "key=bXAxly0AYx428BDuV8UwXXpgPDnSQWFa4oVZxFAgOso=" >> $GITHUB_ENV
           echo "apiServer=https://desk.evosmart.com.tr" >> $GITHUB_ENV
-          echo "custom=eyJhcHAtbmFtZSI6ICJFdm8gRGVzayIsICJjb25uLXR5cGUiOiAiYm90aCIsICJkZWZhdWx0LXNldHRpbmdzIjogeyJ0aGVtZSI6ICJkYXJrIn0sICJvdmVycmlkZS1zZXR0aW5ncyI6IHsiaGlkZS1wb3dlcmVkLWJ5LW1lIjogIlkifX0=" >> $GITHUB_ENV
+          echo "custom=eyJhcHAtbmFtZSI6ICJFdm9EZXNrIiwgImNvbm4tdHlwZSI6ICJib3RoIiwgImRlZmF1bHQtc2V0dGluZ3MiOiB7InRoZW1lIjogImRhcmsifSwgIm92ZXJyaWRlLXNldHRpbmdzIjogeyJoaWRlLXBvd2VyZWQtYnktbWUiOiAiWSJ9fQ==" >> $GITHUB_ENV
           echo "iconlink_url=https://desk.evosmart.com.tr/marka" >> $GITHUB_ENV
           echo "logolink_url=https://desk.evosmart.com.tr/marka" >> $GITHUB_ENV
           echo "themeColor=1E9BE0" >> $GITHUB_ENV
